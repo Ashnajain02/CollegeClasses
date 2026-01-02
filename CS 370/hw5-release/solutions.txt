@@ -1,0 +1,15 @@
+1 Decesions Trees:
+
+Q1: What is the accuracy of an empty decision tree on the training set? 
+Accuracy is the fraction of the examples correctly classified. 
+What is the accuracy on the test set? Briefly explain your answer.
+
+A1: The accuracy of an empty decesion tree on the training set is zero since it has information on how to classify it. 
+The accuracy of an empty decesion tree on the test set is also zero for the same reasons. 
+
+Q2: Suppose you are allowed to find the value of one pixel for predicting the label of the image. 
+Which pixel should it be? This corresponds to a decision tree of depth 1.
+
+A2: **************** the middle pixel? ***********
+
+

@@ -1,0 +1,22 @@
+version: '3.9'
+services:
+  frontend:
+    build: frontend
+    ports:
+      - "3000:3000"
+  appointments:
+    build: appointments
+    ports:
+      - "4030:4030"
+  notes:
+    build: notes
+    ports:
+      - "4020:4020"
+  profile:
+    build: profile
+    ports:
+      - "4010:4010"
+  event-bus:
+    build: event-bus
+    ports:
+      - "8000:8000"

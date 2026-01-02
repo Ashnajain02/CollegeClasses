@@ -1,0 +1,17 @@
+romeo_and_juliet:0.0
+romeo_and_juliet:0.1
+romeo_and_juliet:0.3
+romeo_and_juliet:0.4
+romeo_and_juliet:1.0
+romeo_and_juliet:1.1
+romeo_and_juliet:1.2
+romeo_and_juliet:1.3
+romeo_and_juliet:1.5
+romeo_and_juliet:2.0
+romeo_and_juliet:2.1
+romeo_and_juliet:2.2
+romeo_and_juliet:2.4
+romeo_and_juliet:3.0
+romeo_and_juliet:4.0
+romeo_and_juliet:4.1
+romeo_and_juliet:4.2

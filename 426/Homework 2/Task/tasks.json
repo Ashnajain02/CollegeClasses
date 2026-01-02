@@ -1,0 +1,24 @@
+{
+    "tasks": [
+      {
+        "id": 1,
+        "description": "Wash Dishes",
+        "completed": false
+      },
+      {
+        "id": 2,
+        "description": "Make Dinner",
+        "completed": true
+      },
+      {
+        "id": 3,
+        "description": "Finish 391L Case Breif",
+        "completed": false
+      },
+      {
+        "id": 4,
+        "description": "Call Mom",
+        "completed": false
+      }
+    ]
+  }

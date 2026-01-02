@@ -1,0 +1,36 @@
+{
+    "sessions": [
+      {
+        "id": 1,
+        "tutor": "Ashna Jain",
+        "email": "ashnajain@umass.edu",
+        "tutee": "John Doe",
+        "date" : "Oct 1, 2023",
+        "price": 30
+      },
+      {
+        "id": 2,
+        "tutor": "Ashna Jain",
+        "email": "ashnajain@umass.edu",
+        "tutee": "John Doe",
+        "date" : "Oct 2, 2023",
+        "price": 30
+      },
+      {
+        "id": 3,
+        "tutor": "Ashna Jain",
+        "email": "ashnajain@umass.edu",
+        "tutee": "John Doe",
+        "date" : "Oct 3, 2023",
+        "price": 30
+      },
+      {
+        "id": 4,
+        "tutor": "Ashna Jain",
+        "email": "ashnajain@umass.edu",
+        "tutee": "Mary Doe",
+        "date" : "Oct 4, 2023",
+        "price": 30
+      }
+    ]
+  }

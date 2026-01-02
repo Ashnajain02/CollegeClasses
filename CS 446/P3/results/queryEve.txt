@@ -1,0 +1,8 @@
+loves_labors_lost:0.0
+loves_labors_lost:4.1
+measure_for_measure:1.0
+merry_wives_of_windsor:3.1
+richard_ii:2.3
+romeo_and_juliet:0.2
+twelfth_night:0.4
+two_gentlemen_of_verona:2.0

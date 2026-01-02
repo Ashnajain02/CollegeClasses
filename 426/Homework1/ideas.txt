@@ -1,0 +1,26 @@
+NPM Packages: 
+
+1. npm install dayjs --save
+
+2. 
+
+1. loadtest -n 100 -c 2 --rps 10 -m GET http://localhost:3000/api/sessions
+2. loadtest -n 100 -c 2 --rps 10 -m GET http://localhost:3000/api/sessions/1
+4. loadtest -n 100 -c 2 --rps 10 -m GET http://localhost:3000/api/totalRevenue?tutor=Ashna Jain
+5. loadtest -n 100 -c 2 --rps 10 -m POST -T 'application/json' -P '{
+        "id": 5,
+        "tutor": "POST TEST",
+        "email": "ashnajain@umass.edu",
+        "tutee": "POST TEST",
+        "date" : "POST TEST",
+        "price": 40
+      }' http://localhost:3000/api/sessions
+6. loadtest -n 100 -c 2 --rps 10 -m PUT -T 'application/json' -P '{
+        "id": 1,
+        "tutor": "PUT TEST",
+        "email": "ashnajain@umass.edu",
+        "tutee": "PUT TEST",
+        "date" : "PUT TEST",
+        "price": 40
+      }' http://localhost:3000/api/sessions/5
+7. loadtest -n 100 -c 2 --rps 10 -m DELETE http://localhost:3000/api/sessions/1
